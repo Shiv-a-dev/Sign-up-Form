@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Sign Up</h1>
+        <form action="null" method="post">
+        <fieldset>
+            <legend>Name</legend>
+            <div>
+            <label for="firstname">First Name*:</label>
+            <input type="text" id="firstname" name="firstName" required maxlength="30">
+            </div>
+            <div>
+            <label for="lastname">Last Name:&nbsp;&nbsp;</label>
+            <input type="text" id="lastname" name="LastName"  maxlength="30">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Contact</legend>
+            <div>
+            <label for="email">Email*:</label>
+            <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Account</legend>
+            <div>
+            <label for="username">Username*:</label>
+            <input type="text" id="username" name="username" required maxlength="20">
+            </div>
+            <div>
+            <label for="password">Password*:</label>
+            <input type="password" id="password" name="password" required minlength="8">
+            </div>
+            </fieldset>
+            <input type="submit" value="Sign Up">
+        </form>
+    </div>
+</body>
+</html>
